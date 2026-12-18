@@ -1,0 +1,25 @@
+ALFAJORERÍA - CÓMO EJECUTAR
+===========================
+
+1) MySQL encendido
+   - Con XAMPP: panel de XAMPP > Start en MySQL.
+     Si no arranca porque el puerto 3306 está ocupado, apaga el servicio
+     "MySQL80" (Win+R > services.msc > MySQL80 > Detener).
+   - Con MySQL Server (MySQL80): ya está encendido; usa su contraseña de root.
+
+2) Base de datos (UNA sola vez; borra y vuelve a crear las tablas)
+   phpMyAdmin > Importar > database/alfajoreria-database.sql
+
+3) config_db.json
+   "clave": ""            -> MySQL de XAMPP (sin contraseña)
+   "clave": "tu_clave"    -> MySQL80 u otro MySQL con contraseña
+   Si la contraseña es incorrecta, el programa abre una ventana para escribirla.
+
+4) Abrir el programa
+   En VS Code: abre ESTA carpeta (Archivo > Abrir carpeta) y presiona F5.
+   F5 siempre ejecuta main.py.
+   O en la terminal:  python main.py
+   La primera vez instala solo mysql-connector-python y sv-ttk (necesita internet).
+
+5) Comprobar
+   Agrega un producto en la app y recarga la tabla `productos` en phpMyAdmin.
